@@ -272,6 +272,12 @@ As **23 páginas** do relatório: Capa; Central PCM; Sala de Controle Executiva;
 
 ---
 
+## 🔗 Acesso ao Dashboard
+
+➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/groups/me/reports/fc7f5e94-e5fd-4cb4-9ed1-fd53f1e2b113)**
+
+---
+
 ## 🧰 Stack
 
 **Stack:** Power BI · DAX · modelagem dimensional (modelo estrela v2) · dados fictícios/simulados de PCM
