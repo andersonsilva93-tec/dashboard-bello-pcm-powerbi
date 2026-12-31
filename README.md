@@ -23,7 +23,7 @@
 
 ## 🎬 Funcionamento do dashboard
 
-<img src="images/funcionamento.gif" width="100%" alt="Funcionamento do Dashboard de PCM" />
+<img src="images/funcionamento-lento.gif" width="100%" alt="Funcionamento do Dashboard de PCM" />
 
 ---
 
@@ -219,14 +219,56 @@ As **23 páginas** do relatório: Capa; Central PCM; Sala de Controle Executiva;
 
 ---
 
+### Sala de Controle Executiva
+
+<img src="images/sala-controle-executiva.png" width="100%" alt="Página Sala de Controle Executiva do Dashboard de PCM" />
+
+### Funil Alarme para OS
+
+<img src="images/funil-alarme-os.png" width="100%" alt="Página Funil Alarme para OS do Dashboard de PCM" />
+
+### Simulador PMP
+
+<img src="images/simulador-pmp.png" width="100%" alt="Página Simulador PMP do Dashboard de PCM" />
+
+### Sanitização
+
+<img src="images/sanitizacao-conformidade.png" width="100%" alt="Página Sanitização do Dashboard de PCM" />
+
+### Preditiva
+
+<img src="images/preditiva.png" width="100%" alt="Página Preditiva do Dashboard de PCM" />
+
+### Segurança
+
+<img src="images/seguranca.png" width="100%" alt="Página Segurança do Dashboard de PCM" />
+
+### Relatório Individual
+
+<img src="images/relatorio-individual.png" width="100%" alt="Página Relatório Individual do Dashboard de PCM" />
+
+### Horas Paradas
+
+<img src="images/horas-paradas.png" width="100%" alt="Página Horas Paradas do Dashboard de PCM" />
+
+### MTBF MTTR SLA
+
+<img src="images/mtbf-mttr-mtta-sla.png" width="100%" alt="Página MTBF MTTR SLA do Dashboard de PCM" />
+
+### Custo de Manutenção
+
+<img src="images/custo-manutencao.png" width="100%" alt="Página Custo de Manutenção do Dashboard de PCM" />
+
+---
+
 ## 🔍 Principais análises possibilitadas
 
-✅ Atacar o **Pareto de ativos e causas** com dono do problema, não com média genérica
-✅ Medir a **conversão alarme → OS** e a divergência entre registro detalhado e agregado
-✅ Simular **PMP na meta** e estimar falhas evitadas e economia
-✅ Separar **frequência (MTBF)** de **reparo (MTTR)** por linha e ativo
-✅ Traduzir manutenção em **custo por tonelada** para a conversa com produção
-✅ Auditar **grão e ponderação** de cada KPI antes de concluir
+✅ Atacar o **Pareto de ativos e causas** com dono do problema, não com média genérica  
+✅ Medir a **conversão alarme → OS** e a divergência entre registro detalhado e agregado  
+✅ Simular **PMP na meta** e estimar falhas evitadas e economia  
+✅ Separar **frequência (MTBF)** de **reparo (MTTR)** por linha e ativo  
+✅ Traduzir manutenção em **custo por tonelada** para a conversa com produção  
+✅ Auditar **grão e ponderação** de cada KPI antes de concluir  
 
 ---
 
