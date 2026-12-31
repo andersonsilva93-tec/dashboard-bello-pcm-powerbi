@@ -272,6 +272,12 @@ As **23 páginas** do relatório: Capa; Central PCM; Sala de Controle Executiva;
 
 ---
 
+## 🧰 Stack
+
+**Stack:** Power BI · DAX · modelagem dimensional (modelo estrela v2) · dados fictícios/simulados de PCM
+
+---
+
 ## 🛠️ Tecnologias utilizadas
 
 - **Power BI** — relatório, modelo semântico, navegação e publicação
@@ -302,7 +308,7 @@ Engenheiro Polímata em transição para Data Science, Inteligência Artificial 
 
 ## 📄 Licença
 
-Projeto de portfólio com dados fictícios/simulados, publicado para apresentação do trabalho do autor. Reprodução do conteúdo apenas com atribuição e sem uso comercial sem autorização.
+Projeto de portfólio com dados fictícios/simulados. Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição, inclusive para uso comercial.
 
 ---
 
