@@ -274,7 +274,7 @@ As **23 páginas** do relatório: Capa; Central PCM; Sala de Controle Executiva;
 
 ## 🔗 Acesso ao Dashboard
 
-➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTYwODk4ZmYtMjEwMS00Y2M0LWIzNDUtMmM0NGQ4MTU1YmQxIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMWI0YjQzMjctMjcyOS00ODdiLTlmZTUtNTIxMDg2OTQzMTNjIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
