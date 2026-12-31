@@ -274,7 +274,7 @@ As **23 páginas** do relatório: Capa; Central PCM; Sala de Controle Executiva;
 
 ## 🔗 Acesso ao Dashboard
 
-➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/groups/me/reports/fc7f5e94-e5fd-4cb4-9ed1-fd53f1e2b113)**
+➡️ **[Abrir o dashboard publicado no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTYwODk4ZmYtMjEwMS00Y2M0LWIzNDUtMmM0NGQ4MTU1YmQxIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
@@ -314,7 +314,7 @@ Engenheiro Polímata em transição para Data Science, Inteligência Artificial 
 
 ## 📄 Licença
 
-Projeto de portfólio com dados fictícios/simulados. Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição, inclusive para uso comercial.
+Projeto de portfólio com dados fictícios/simulados. Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição e autorização do autor, inclusive para uso comercial. Reprodução sem atribuição ou sem autorização do autor configura plágio e violação de direitos autorais, nos termos da Lei nº 9.610/1998.
 
 ---
 
